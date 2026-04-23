@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+groq
+faiss-cpu
+python-dotenv
